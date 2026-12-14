@@ -32,18 +32,17 @@ Isi repository ini masih berupa draf/kerangka awal (seperti *notebook* percobaan
    git clone [https://github.com/ratuqurratul33/Chatbot-Template.git](https://github.com/ratuqurratul33/Chatbot-Template.git)
    cd Chatbot-Template
 
-Aktifkan virtual environment lalu pasang dependensi yang diperlukan:
+### 1. Aktifkan virtual environment lalu pasang dependensi yang diperlukan:
 
-Bash
+#### pada terminal 
 python -m venv .venv
-# Windows PowerShell:
+#Windows PowerShell:
 .venv\Scripts\Activate.ps1
 pip install -r requirements.txt
-Buat file .env di folder utama (pastikan .env sudah masuk ke .gitignore):
-
-Cuplikan kode
+### 2. Buat file .env di folder utama (pastikan .env sudah masuk ke .gitignore):
+#### Cuplikan kode
 GEMINI_API_KEY=masukkan_api_key_anda_di_sini
-4. Pengingat Penggunaan
-Perlakukan template ini sebagai titik awal (boilerplate), bukan standar baku.
 
+## 4.Pengingat Penggunaan
+Perlakukan template ini sebagai titik awal (boilerplate), bukan standar baku.
 Rapikan file eksperimen, hapus file yang tidak terpakai, dan uji alur aplikasi secara menyeluruh sebelum digunakan untuk kebutuhan nyata.
